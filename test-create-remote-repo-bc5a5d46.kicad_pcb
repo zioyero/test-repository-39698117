@@ -1,0 +1,107 @@
+(kicad_pcb (version 20241229) (generator circuitly_kicad_board)
+
+  (general (thickness 0))
+  (layers
+    (0 "F.Cu" signal)
+    (1 "B.Cu" signal)
+    (33 "B.Adhes" user)
+    (32 "F.Adhes" user)
+    (35 "B.Paste" user)
+    (34 "F.Paste" user)
+    (37 "B.SilkS" user)
+    (36 "F.SilkS" user)
+    (39 "B.Mask" user)
+    (38 "F.Mask" user)
+    (40 "Dwgs.User" user)
+    (41 "Cmts.User" user)
+    (42 "Eco1.User" user)
+    (43 "Eco2.User" user)
+    (44 "Edge.Cuts" user)
+    (45 "Margin" user)
+    (47 "B.CrtYd" user)
+    (46 "F.CrtYd" user)
+    (49 "B.Fab" user)
+    (48 "F.Fab" user)
+  )
+
+  (setup
+    (stackup
+      (layer "F.Cu"
+      )
+      (layer "B.Cu"
+      )
+      (layer "B.Paste"
+      )
+      (layer "F.Paste"
+      )
+      (layer "B.SilkS"
+      )
+      (layer "F.SilkS"
+      )
+      (layer "B.Mask"
+      )
+      (layer "F.Mask"
+      )
+      (copper_finish "ENIG")
+      (dielectric_constraints no)
+      (edge_plating no)
+      (edge_connector no)
+      (castellated_pads no)
+    )
+    (pad_to_mask_clearance 0)
+    (allow_soldermask_bridges_in_footprints no)
+    (pcbplotparams
+
+      (disableapertmacros yes)
+      (usegerberextensions no)
+      (usegerberattributes yes)
+      (usegerberadvancedattributes no)
+      (creategerberjobfile no)
+      (gerberprecision 3)
+      (dashed_line_dash_ratio 0)
+      (dashed_line_gap_ratio 0)
+      (svgprecision 3)
+      (psa4output no)
+      (plotfptext no)
+      (plotreference yes)
+      (plotvalue yes)
+      (scaleselection 0)
+      (plotframeref yes)
+      (viasonmask no)
+      (mode 1)
+      (useauxorigin no)
+      (hpglpennumber 0)
+      (hpglpenspeed 0)
+      (hpglpendiameter 0)
+      (pdf_front_fp_property_popups no)
+      (pdf_back_fp_property_popups no)
+      (pdf_metadata no)
+      (dxfpolygonmode no)
+      (dxfimperialunits yes)
+      (dxfusepcbnewfont yes)
+      (psnegative no)
+      (plotinvisibletext no)
+      (sketchpadsonfab no)
+      (plotpadnumbers no)
+      (hidednponfab no)
+      (sketchdnponfab no)
+      (crossoutdnponfab no)
+      (subtractmaskfromsilk no)
+      (outputformat 1)
+      (mirror no)
+      (drillshape 2)
+      (outputdirectory "")
+    ))
+  (net 0 "")
+
+
+
+
+
+
+
+
+
+
+
+)
